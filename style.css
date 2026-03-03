@@ -1,0 +1,167 @@
+:root {
+  --text-color: #fff;
+  --font-inter: "Inter", system-ui, sans-serif;
+  --border-radius: 40px;
+  --paragraph-text-color: #b2b2b6ec;
+  --built-mintlify-backgroundcolor: #08090A;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #14120B;
+}
+
+main{
+  background-image: url(https://www.mintlify.com/hero/bg-dark.svg);  
+  background-repeat: no-repeat;  
+  object-fit: contain;
+  width: 100vw;
+  height: 100vw;
+  font-family: Arial, Helvetica , sans-serif;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 13px;
+    padding-left: 190px;
+    padding-right: 190px;
+}
+
+.left-nav{
+    color: var(--text-color);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.center-nav{
+    display: flex;
+    align-items: center;
+    gap: 21px;
+}
+
+.center-nav a{
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.right-nav{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-dark{
+    text-decoration: none;
+    background-color: #111827;
+    color: white;
+    border: 1px solid #1f2937;
+    border-radius: 50px;
+    padding: 5px 10px;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+}
+.btn-light{
+    text-align: center;
+    text-decoration: none;
+    background-color: #FFFFFF;
+    color: #353636;
+    border: 1px solid #1f2937;
+    border-radius: 50px;
+    padding: 5px 10px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.hero{
+    text-align: center;
+    color: #FFFFFF;
+    margin-top: 100px;
+    
+}
+.hero-headline h1{
+    font-size: 58.5px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.hero-headline p{
+    padding-top: 30px;
+    font-size: 18.5px;
+    font-weight: 400;
+}
+
+.hero-form {
+  display: flex;
+  align-items: center;
+  width: 460px;
+  padding: 6px;
+  border-radius: 999px;
+  border: 0.5px solid #ffffff81;
+  background-color: #285D6E;
+  margin-top: 40px;
+  margin-left: 550px;
+}
+
+
+.hero-input {
+  flex: 1;
+  padding: 14px 20px;
+  border: none;
+  outline: none;
+ background: transparent;
+  color: white;
+  font-size: 15px;
+  border-radius: 999px;
+}
+
+.hero-btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #111827;
+  font-weight: 600;
+  font-size: 14px;
+}
+.mintlify-image{
+    padding-top: 100px;
+    display: flex;
+    justify-content: center;   
+    align-items: center;       
+}
+
+.mintlify-image img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 30px;
+    border: 1px solid #11334F;
+}
+.built-mintlify{
+    text-align: center;
+    font-family: var(--font-inter);
+    background-color: var(--built-mintlify-backgroundcolor);
+    height: 100vw;
+}
+.built-mintlify h2{
+    margin-top: 50px;
+    font-size: 38px;
+    font-weight: 650;
+    color: var(--text-color);
+}
+.built-mintlify p{
+    color: var(--paragraph-text-color);
+    font-size: 18px;
+    font-weight: 420;
+    margin-top: 10px;
+}
